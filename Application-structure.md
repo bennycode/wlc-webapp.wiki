@@ -1,0 +1,1 @@
+Der "PlaylistController" speichert eine Entität über den "BaseController". Der "BaseController" nutzt zum Speichern den "BaseService". Der "BaseService" validiert dann vor dem Speichern die Entität, leert den Cache und speichert die Entität über das Repository.
