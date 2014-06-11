@@ -12,3 +12,12 @@
 * http://java.dzone.com/articles/top-21-java-based-content
 * http://blog.dreamcss.com/content-management-system/java-based-cms/
 * http://zoomzum.com/10-most-popular-java-based-cms/
+
+## CRUD / Scaffolding Frameworks
+http://stackoverflow.com/questions/414583/
+
+* [OpenXava](http://openxava.org/)
+* [Apache Isis](http://isis.apache.org/index.html)
+* [LightAdmin](http://lightadmin.org/)
+* [Tynamo](http://tynamo.org/)
+* [AppFuse](http://appfuse.org/display/APF/Home)
