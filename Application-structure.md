@@ -16,3 +16,16 @@ Der "PlaylistController" speichert eine Entität über den "BaseController". Der
 ## ComponentFactory
 
 Die "ComponentFactory" erstellt Komponenten, deren Werte über eine "Value Expression" gebunden wird. Eine "Value Expression" sieht wie folgt aus: "#{playlistController.item.creator}".
+
+## How to add Fonts
+
+- Put fonts to ```\src\main\webapp\fonts```
+- Put CSS file to ```\src\main\webapp\resources\css\fonts```
+- Link font files in CSS file with:
+```
+src: url('../fonts/my-font.css');
+```
+- Reference CSS File with
+```
+<h:outputStylesheet library="css/fonts" name="my-font.css" />
+```
