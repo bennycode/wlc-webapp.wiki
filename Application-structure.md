@@ -29,3 +29,19 @@ src: url('../fonts/my-font.css');
 ```
 <h:outputStylesheet library="css/fonts" name="my-font.css" />
 ```
+
+## Reference Images in CSS Files
+
+Image:
+
+```
+src\main\webapp\resources\images\chalkboard.png
+```
+
+Example:
+
+```css
+.chalkboard-background {
+  background-image: url("#{resource['images:chalkboard.png']}");
+}
+```
