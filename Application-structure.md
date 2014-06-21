@@ -19,13 +19,13 @@ Die "ComponentFactory" erstellt Komponenten, deren Werte über eine "Value Expre
 
 ## How to add Fonts
 
-- Put fonts to ```\src\main\webapp\fonts```
-- Put CSS file to ```\src\main\webapp\resources\css\fonts```
+- Put fonts to: ```\src\main\webapp\fonts```
+- Put CSS file to: ```\src\main\webapp\resources\css\fonts```
 - Link font files in CSS file with:
 ```
 src: url('../fonts/my-font.css');
 ```
-- Reference CSS File with
+- Reference CSS File with:
 ```
 <h:outputStylesheet library="css/fonts" name="my-font.css" />
 ```
