@@ -36,3 +36,5 @@ Example:
   background-image: url("#{resource['images:chalkboard.png']}");
 }
 ```
+
+Link: [Background url path in a jsf template](http://stackoverflow.com/a/12176401/451634)
