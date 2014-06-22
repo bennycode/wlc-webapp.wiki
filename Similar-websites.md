@@ -1,8 +1,13 @@
 ## Direct links
-* https://www.codeschool.com/
-* https://www.codeclub.org.uk/
+* [Udemy](https://www.udemy.com/)
+* [code school](https://www.codeschool.com/)
+* [Khan Academy](https://www.khanacademy.org/)
 * https://codebabes.com/
 * http://www.itcuties.com/
+* https://www.codeclub.org.uk/
+
+## Facts
+* Best selling course on Udemy: https://www.udemy.com/user-experience-design-fundamentals/ (2014/06/22)
 
 ## Reviews
 * http://blog.ted.com/2013/01/29/10-places-where-anyone-can-learn-to-code/ 
