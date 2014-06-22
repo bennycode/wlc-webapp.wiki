@@ -1,6 +1,6 @@
 # JSF
 
-## Display an element only in development stage
+## Display an element only in dev mode
 
 ```xhtml
 <h:panelGroup rendered="#{facesContext.isProjectStage('Development')}">
