@@ -1,4 +1,9 @@
-## JSF
+# JSF
+
+## How-Tos
+- [Using Properties Files (Resource Bundles)](http://courses.coreservlets.com/Course-Materials/pdf/jsf/05-Properties-Files.pdf)
+
+## Best Practices
 
 - [Resource Bundle Tricks (Markus Eisele)](http://blog.eisele.net/2012/08/resource-bundle-tricks-and-best.html)
 - [Best practices for composite components (IBM)](http://www.ibm.com/developerworks/web/library/j-jsf2fu0111/)
