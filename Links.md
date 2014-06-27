@@ -3,6 +3,9 @@
 
 ## JSF
 
+### Free Books
+- [CoreJSF](http://www.d.umn.edu/~gshute/cs4531/lectures/CoreJSF/ch1/ch1.xhtml)
+
 ### How-Tos
 - [Using Properties Files (Resource Bundles)](http://courses.coreservlets.com/Course-Materials/pdf/jsf/05-Properties-Files.pdf)
 - [How to change locale of JSF web application using PhaseListner](http://nnisansala.blogspot.de/p/how-to-change-locale-of-jsf-web.html)
