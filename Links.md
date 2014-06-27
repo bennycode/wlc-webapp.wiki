@@ -5,6 +5,7 @@
 
 ### How-Tos
 - [Using Properties Files (Resource Bundles)](http://courses.coreservlets.com/Course-Materials/pdf/jsf/05-Properties-Files.pdf)
+- [How to change locale of JSF web application using PhaseListner](http://nnisansala.blogspot.de/p/how-to-change-locale-of-jsf-web.html)
 
 ### Best Practices
 - [Resource Bundle Tricks (Markus Eisele)](http://blog.eisele.net/2012/08/resource-bundle-tricks-and-best.html)
