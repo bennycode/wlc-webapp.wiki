@@ -1,6 +1,6 @@
 Welcome to the wlc-webapp wiki!
 
-## Deploy webapp
+## Release wlc-webapp
 Prepare the release of WLC:
 ```
 mvn release:clean
