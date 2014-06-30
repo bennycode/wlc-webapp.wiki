@@ -4,6 +4,7 @@
 ## Rechtliches
 - [Abmahncheck](http://www.abmahnung-internet.de/abmahncheck/)
 - [Gekaufte Blogposts](http://www.e-recht24.de/artikel/marketing-seo/7573-gekaufte-fans-bezahlte-blogposts.html)
+- [Google: Was wir von gekauften und verkauften Links halten](http://googlewebmastercentral-de.blogspot.de/2011/02/was-wir-von-gekauften-und-verkauften.html)
 
 ## SEO
 - [31 SEO Fehler, die man bei der eigenen Firmenwebsite vermeiden sollte](http://www.selbstaendig-im-netz.de/2011/11/24/suchmaschinen/31-seo-fehler-die-man-bei-der-eigenen-firmenwebsite-vermeiden-sollte-teil-1/)
