@@ -1,6 +1,10 @@
 ## Administration
 - [Google Developers Console for Auth Credentials](https://console.developers.google.com/project/apps~we-love-coding/apiui/credential)
 
+## Rechtliches
+- [Abmahncheck](http://www.abmahnung-internet.de/abmahncheck/)
+- [Gekaufte Blogposts](http://www.e-recht24.de/artikel/marketing-seo/7573-gekaufte-fans-bezahlte-blogposts.html)
+
 ## SEO
 - [31 SEO Fehler, die man bei der eigenen Firmenwebsite vermeiden sollte](http://www.selbstaendig-im-netz.de/2011/11/24/suchmaschinen/31-seo-fehler-die-man-bei-der-eigenen-firmenwebsite-vermeiden-sollte-teil-1/)
 
