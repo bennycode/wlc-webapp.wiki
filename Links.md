@@ -1,3 +1,6 @@
+## Administration
+- [Google Developers Console for Auth Credentials](https://console.developers.google.com/project/apps~we-love-coding/apiui/credential)
+
 ## SEO
 - [31 SEO Fehler, die man bei der eigenen Firmenwebsite vermeiden sollte](http://www.selbstaendig-im-netz.de/2011/11/24/suchmaschinen/31-seo-fehler-die-man-bei-der-eigenen-firmenwebsite-vermeiden-sollte-teil-1/)
 
