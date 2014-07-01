@@ -1,5 +1,5 @@
 ## Links
- * [Documentation home](Home)
+ * [Links](Links)
  * [GitHub Project](https://github.com/mitreid-connect)
  * [Generated documentation](https://mitreid-connect.github.com/)
  * [![Maven Central](https://maven-badges.herokuapp.com/maven-central/org.mitre/openid-connect-parent/badge.svg)](https://maven-badges.herokuapp.com/maven-central/org.mitre/openid-connect-parent)
