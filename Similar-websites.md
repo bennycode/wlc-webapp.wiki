@@ -5,6 +5,7 @@
 * https://codebabes.com/
 * http://www.itcuties.com/
 * https://www.codeclub.org.uk/
+* [igitaleducation.tv](http://www.digitaleducation.tv/)
 
 ## Facts
 * Best selling course on Udemy: https://www.udemy.com/user-experience-design-fundamentals/ (2014/06/22)
