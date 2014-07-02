@@ -49,7 +49,7 @@ Check out the forks master
 git checkout master
 # Switched to branch 'master'
 ```
-Merge the upstream-branch with the fork on terminal or in any other software
+Merge the upstream-branch with the fork on terminal or in any other software (Link: [NetBeans Merge](https://netbeans.org/kb/docs/ide/git.html#branchMerge))
 ```
 git merge upstream/master
 # Updating a422352..5fdff0f
