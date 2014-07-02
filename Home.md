@@ -16,7 +16,7 @@ mvn release:rollback
 ```
 
 ## Merge FHB-Fork with WLC-Original
-# Configuring a remote for a fork (only once)
+### Configuring a remote for a fork (only once)
 On Terminal: Check if the remote upstream already exists
 ```
 git remote -v
@@ -34,7 +34,7 @@ git remote -v
 # upstream  https://github.com/bennyn/wlc-webapp.git (push)
 ```
 
-# Merging the upstream-branch with the fork
+### Merging the upstream-branch with the fork
 ```
 git fetch upstream
 # remote: Counting objects: 75, done.
