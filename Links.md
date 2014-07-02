@@ -16,6 +16,7 @@
 - [CoreJSF](http://www.d.umn.edu/~gshute/cs4531/lectures/CoreJSF/ch1/ch1.xhtml)
 
 ### How-Tos
+- [Creating HTML5 Pages in JavaServer Faces 2.2](http://www.oracle.com/webfolder/technetwork/tutorials/obe/java/HTML5-JSF/html5jsf.html)
 - [Using Properties Files (Resource Bundles)](http://courses.coreservlets.com/Course-Materials/pdf/jsf/05-Properties-Files.pdf)
 - [How to change locale of JSF web application using PhaseListner](http://nnisansala.blogspot.de/p/how-to-change-locale-of-jsf-web.html)
 - [Webentwicklung mit JSF](http://blog.mueller-bruehl.de/de/web-development/tutorial-webentwicklung-mit-jsf-i/)
