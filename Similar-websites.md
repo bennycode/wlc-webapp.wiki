@@ -6,6 +6,7 @@
 * http://www.itcuties.com/
 * https://www.codeclub.org.uk/
 * [igitaleducation.tv](http://www.digitaleducation.tv/)
+* [Java Software Development Tutorials and Videos](http://www.java-tv.com/)
 
 ## Facts
 * Best selling course on Udemy: https://www.udemy.com/user-experience-design-fundamentals/ (2014/06/22)
