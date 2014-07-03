@@ -1,12 +1,16 @@
 ## Direct links
-* [Udemy](https://www.udemy.com/)
+* [Code Club](https://www.codeclub.org.uk/)
 * [code school](https://www.codeschool.com/)
-* [Khan Academy](https://www.khanacademy.org/)
-* https://codebabes.com/
-* http://www.itcuties.com/
-* https://www.codeclub.org.uk/
+* [codebabes.com](https://codebabes.com/)
+* [egghead.io](https://egghead.io/)
 * [igitaleducation.tv](http://www.digitaleducation.tv/)
+* [itcuties](http://www.itcuties.com/)
 * [Java Software Development Tutorials and Videos](http://www.java-tv.com/)
+* [Khan Academy](https://www.khanacademy.org/)
+* [pluralsight](http://www.pluralsight.com/)
+* [Treehouse](http://teamtreehouse.com/)
+* [Tuts+](http://tutsplus.com/)
+* [udemy](https://www.udemy.com/)
 
 ## Facts
 * Best selling course on Udemy: https://www.udemy.com/user-experience-design-fundamentals/ (2014/06/22)
