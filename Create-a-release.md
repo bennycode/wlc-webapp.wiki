@@ -16,7 +16,7 @@ The ```clean``` command will make an automatic rollback impossible so you have t
  * [Prepare a Release](http://maven.apache.org/maven-release/maven-release-plugin/examples/prepare-release.html)
 
 ## Release label
-It is important that you write a ```/``` between the artifact id and version number.
+It is important that you write a ```/``` between the artifact id and the version number.
 
 **Example:**
 
