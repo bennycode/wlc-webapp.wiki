@@ -26,6 +26,7 @@
 - [Best practices for composite components (IBM)](http://www.ibm.com/developerworks/web/library/j-jsf2fu0111/)
 - [Scope management for clean sessions (Orientation in Objects GmbH)](http://www.oio.de/public/java/jsf-best-practices-javaserver-faces-session-tips.htm)
 - [Handpicked high quality answers](https://jsf.zeef.com/bauke.scholtz)
+- [What is the JSF resource library for and how should it be used?](http://stackoverflow.com/questions/11988415/what-is-the-jsf-resource-library-for-and-how-should-it-be-used)
 
 ## Nice to know
 - [What is the use of faces-config.xml in JSF 2?](http://stackoverflow.com/questions/7583038/what-is-the-use-of-faces-config-xml-in-jsf-2)
