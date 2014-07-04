@@ -10,6 +10,7 @@
 * [pluralsight](http://www.pluralsight.com/)
 * [Treehouse](http://teamtreehouse.com/)
 * [Tuts+](http://tutsplus.com/)
+* [tutorialspoint](http://www.tutorialspoint.com/)
 * [udemy](https://www.udemy.com/)
 
 ## Facts
