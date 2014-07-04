@@ -27,7 +27,7 @@ The console will suggest ```wlc-webapp-0.0.14``` but you should use ```wlc-webap
 ![](http://s1.directupload.net/images/140704/mehf8itw.png)
 
 ## Release wlc-webapp
-Prepare the release of WLC:
+Prepare the release:
 ```
 mvn release:clean
 mvn release:prepare 
