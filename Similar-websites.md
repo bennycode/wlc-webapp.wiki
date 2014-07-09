@@ -17,7 +17,8 @@
 * [udemy](https://www.udemy.com/)
 
 **Text-Tutorials**
-[CSS, HTML und Javascript mit {stil}](http://www.mediaevent.de/)
+
+* [CSS, HTML und Javascript mit {stil}](http://www.mediaevent.de/)
 
 ## Facts
 * Best selling course on Udemy: https://www.udemy.com/user-experience-design-fundamentals/ (2014/06/22)
