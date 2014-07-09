@@ -1,4 +1,7 @@
 ## Direct links
+
+**Video-Tutorials**
+
 * [Code Club](https://www.codeclub.org.uk/)
 * [code school](https://www.codeschool.com/)
 * [codebabes.com](https://codebabes.com/)
@@ -12,6 +15,9 @@
 * [Tuts+](http://tutsplus.com/)
 * [tutorialspoint](http://www.tutorialspoint.com/)
 * [udemy](https://www.udemy.com/)
+
+**Text-Tutorials**
+[CSS, HTML und Javascript mit {stil}](http://www.mediaevent.de/)
 
 ## Facts
 * Best selling course on Udemy: https://www.udemy.com/user-experience-design-fundamentals/ (2014/06/22)
