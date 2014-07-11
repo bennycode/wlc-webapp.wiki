@@ -15,6 +15,9 @@ The ```clean``` command will make an automatic rollback impossible so you have t
 **More info:**
  * [Prepare a Release](http://maven.apache.org/maven-release/maven-release-plugin/examples/prepare-release.html)
 
+**Note:**
+ * On Windows you should close your IDE or stop the project if it is running because this can have issues while building the release (files can be locked for example).
+
 ## Release label
 It is important that you write a ```/``` between the artifact id and the version number.
 
