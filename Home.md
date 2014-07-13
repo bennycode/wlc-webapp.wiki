@@ -43,4 +43,16 @@ git merge upstream/master
 #  delete mode 100644 README
 #  create mode 100644 README.md
 ```
+
+Unfortunately there are some things left:
+```
+PlaylistTest - comment in Difficulty
+PlaylistDTO - comment in Difficulty
+RestV1 DTOMapper - comment in Difficulty
+RestV1 CategoryResourceIT - change url .../service/.. to .../fhb/...
+RestV1 PlaylistResourceIT - change url .../service/.. to .../fhb/...
+RestV1 VideoResourceIT - change url .../service/.. to .../fhb/...
+PlaylistTest.properties - revert JSON with difficulty from history
+```
+
 DONE
