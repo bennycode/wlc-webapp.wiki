@@ -32,7 +32,7 @@ Check out the forks master
 git checkout master
 # Switched to branch 'master'
 ```
-Merge the upstream-branch with the fork on terminal or in any other software (Link: [NetBeans Merge](https://netbeans.org/kb/docs/ide/git.html#branchMerge))
+Merge the upstream-branch with the fork on terminal or in any other software (Link: [NetBeans Merge](https://netbeans.org/kb/docs/ide/git.html#branchMerge)). You can merge with git and then resolve conflicts with NetBeans as well.
 ```
 git merge upstream/master
 # Updating a422352..5fdff0f
@@ -44,15 +44,5 @@ git merge upstream/master
 #  create mode 100644 README.md
 ```
 
-Unfortunately there are some things left:
-```
-PlaylistTest - comment in Difficulty
-PlaylistDTO - comment in Difficulty
-RestV1 DTOMapper - comment in Difficulty
-RestV1 CategoryResourceIT - change url .../service/.. to .../fhb/...
-RestV1 PlaylistResourceIT - change url .../service/.. to .../fhb/...
-RestV1 VideoResourceIT - change url .../service/.. to .../fhb/...
-PlaylistTest.properties - revert JSON with difficulty from history
-```
 
 DONE
