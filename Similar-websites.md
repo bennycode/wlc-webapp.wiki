@@ -7,6 +7,7 @@
 * [codebabes.com](https://codebabes.com/)
 * [egghead.io](https://egghead.io/)
 * [digitaleducation.tv](http://www.digitaleducation.tv/)
+* [gotoandlearn](http://gotoandlearn.com/)
 * [itcuties](http://www.itcuties.com/)
 * [Java Software Development Tutorials and Videos](http://www.java-tv.com/)
 * [Khan Academy](https://www.khanacademy.org/)
