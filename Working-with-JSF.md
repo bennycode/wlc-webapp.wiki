@@ -38,3 +38,47 @@ Example:
 ```
 
 Link: [Background url path in a jsf template](http://stackoverflow.com/a/12176401/451634)
+
+## Creating a redirect ##
+
+### With h:commandLink ###
+
+```xhtml
+<h:form>
+  <h:commandLink 
+    action="#{loginBean.logout}" 
+    value="Logout" 
+  />
+</h:form>
+```
+
+```java
+public String logout() {
+  return "/login.xhtml";
+}
+```
+
+### With HTML ###
+
+```xhtml
+<a href="#{loginBean.logout}">Logout</a>
+```
+
+```java
+public void logout() {
+  FacesContext facesContext = FacesContext.getCurrentInstance();
+  try {
+    facesContext.getExternalContext().redirect("/login.xhtml");
+  } catch (IOException ex) { ... }
+}
+```
+
+or
+
+```java
+public String logout() {
+  FacesContext facesContext = FacesContext.getCurrentInstance();
+  String url = facesContext.getExternalContext().getRequestContextPath() + "/login.xhtml";
+  return url;
+}
+```
