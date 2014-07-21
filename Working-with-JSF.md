@@ -1,5 +1,8 @@
 # JSF
 
+## Links
+- [How to do 10 Common Tasks in JSF 2.0](http://java.dzone.com/articles/how-do-10-common-tasks-jsf-20)
+
 ## Display an element only in dev mode
 
 ```xhtml
