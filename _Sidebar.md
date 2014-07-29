@@ -5,7 +5,8 @@
  
 ## Development 
  * [Refactoring](Refactoring)
- * [Working with JSF](Working-with-JSF)
+
 
 ## Best Practices 
  * [JavaScript](Best-Practices-JavaScript)
+ * [Java Server Faces](Working-with-JSF)
