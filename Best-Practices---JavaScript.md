@@ -1,4 +1,4 @@
-* Custom Objects *
+**Custom Objects**
 
 ```javascript
 window.MyNameSpace = window.MyNameSpace || {};
