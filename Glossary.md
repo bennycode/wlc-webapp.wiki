@@ -1,0 +1,7 @@
+- Duck Typing
+- Graceful Degradation
+- Graceful shutdown
+- Hoisting
+- Progressive Enhancement
+- Responsive Webdesign
+- Scoping
