@@ -10,7 +10,7 @@ window.MyNameSpace.MyFile = (function() {
    * of custom objects in JavaScript.
    * 
    * @param {File} file https://developer.mozilla.org/en-US/docs/Web/API/File
-   * @returns MyFile
+   * @returns {MyFile}
    */
   function MyFile(file) {
     this.name = file.name;
