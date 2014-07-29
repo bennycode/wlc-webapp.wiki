@@ -27,3 +27,11 @@ window.MyNameSpace.MyFile = (function() {
 
 })();
 ```
+
+**Callback execution**
+
+```javascript
+if (typeof callback === 'function') {
+  callback();
+}
+```
