@@ -41,7 +41,7 @@ if (typeof callback === 'function') {
 Checks should be done once. Ideally in the constructor of the object that uses that library. The check should NOT be done in an object's function that is executed more than once.
 
 ```javascript
-if (typeof window.loadImage === 'undefined') {
+if (window.loadImage === undefined) {
   console.warn('JavaScript Load Image library is missing. Download: https://github.com/blueimp/JavaScript-Load-Image');
 }
 ```
