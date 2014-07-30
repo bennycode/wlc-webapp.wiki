@@ -59,3 +59,7 @@ if (typeof window.loadImage === 'undefined') {
   console.warn('JavaScript Load Image library is missing. Download: https://github.com/blueimp/JavaScript-Load-Image');
 }
 ```
+
+**Namespaces**
+
+There are no namespaces in JavaScript but there is something called [JavaScript Object Management](https://developer.mozilla.org/en-US/Add-ons/Overlay_Extensions/XUL_School/JavaScript_Object_Management) which looks similar.
