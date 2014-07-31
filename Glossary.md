@@ -15,3 +15,5 @@
 *-*
 
 When your website is linked to by another website it is called an **inbound link**. When you link to another website, it is called an **outbound link**.
+
+Tired of people using your bandwidth by putting the images hosted on your server on their website? Then prevent **hotlinking**.
