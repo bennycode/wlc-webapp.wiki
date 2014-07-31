@@ -11,3 +11,7 @@
 - Promises
 - Responsive Webdesign
 - Scoping
+
+*-*
+
+When your website is linked to by another website it is called an **inbound link**. When you link to another website, it is called an **outbound link**.
