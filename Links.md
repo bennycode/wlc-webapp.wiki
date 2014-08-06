@@ -9,6 +9,7 @@
 ## SEO
 - [31 SEO Fehler, die man bei der eigenen Firmenwebsite vermeiden sollte](http://www.selbstaendig-im-netz.de/2011/11/24/suchmaschinen/31-seo-fehler-die-man-bei-der-eigenen-firmenwebsite-vermeiden-sollte-teil-1/)
 - [12 Rules for Choosing the Right Domain Name](http://moz.com/blog/how-to-choose-the-right-domain-name)
+- [SEO Tutorial](http://www.seo-united.de/sitemap.html)
 
 ## JSF
 
