@@ -1,4 +1,5 @@
 - Agile Development
+- [BEM Front-End Methodology](http://www.smashingmagazine.com/2012/04/16/a-new-front-end-methodology-bem/)
 
 *-*
 
