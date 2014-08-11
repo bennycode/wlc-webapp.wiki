@@ -15,6 +15,7 @@
  * [Refactoring](Refactoring)
 
 ## Infrastructure
+ * [REST Service](REST-Service)
  * [Server IPs](Server)
 
 ## Legacy
