@@ -40,6 +40,8 @@ Wir haben ein Google-Drive Laufwerk, auf dem Dateien und Informationen zu unsere
 
 Die Datei ```nbactions.xml``` enthält Informationen zu Access Token und Auth Credentials unserer Webseite. Aus diesem Grund ist die Datei nicht für die Öffentlichkeit bestimmt und nur mit bestimmten Zugriffsrechten  abrufbar.
 
+Hat man Zugriff auf die Datei ```nbactions.xml```, so muss man diese in das Hauptverzeichnis der auf GitHub ausgecheckten ```wlc-webapp``` kopieren. Die Datei wird von Git ignoriert und darf nicht in öffentlichen Repositories eingecheckt werden!
+
 ### Node und LESS installieren
 
 ### LESS Compiler in NetBeans einstellen
