@@ -30,6 +30,9 @@ Für die Entwicklung an der We Love Coding Webapp wird eine MySQL 5-Datenbank be
 - Password: 123456
 - Host: localhost
 
+Benutzer von XAMPP können die oben angegebene Konfiguration ganz einfach über phpMyAdmin anlegen:
+
+![](https://dl.dropboxusercontent.com/u/74217418/we-love-coding/webapp-setup/1-mysql-database.png)
 
 ### nbactions.xml kopieren
 
