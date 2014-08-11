@@ -44,4 +44,16 @@ Hat man Zugriff auf die Datei ```nbactions.xml```, so muss man diese in das Haup
 
 ### Node und LESS installieren
 
+Um während der Entwicklung on-the-fly LESS-Dateien zu kompilieren, muss ein LESS Compiler installiert werden. Damit ein LESS Compiler installiert werden kann, muss vorher [node](http://nodejs.org/) installiert werden. 
+
+Es folgen die benötigten Schritte zur Installation von LESS:
+
+1. [Install NodeJS](http://nodejs.org/)
+2. On command line: 
+```bash
+npm install -g less
+```
+3. Add **lessc.cmd** (for Windows) to the LESS path in NetBeans:
+**C:\Users\username\AppData\Roaming\npm\lessc.cmd**
+
 ### LESS Compiler in NetBeans einstellen
