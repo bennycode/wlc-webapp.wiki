@@ -3,15 +3,15 @@
  * [![Build Status](http://93.180.157.228:8080/buildStatus/icon?job=WeLoveCoding_Test)](http://93.180.157.228:8080/job/WeLoveCoding_Test/)
 
 ## Onboarding
- 1. [Run We Love Coding](Run-We-Love-Coding)
- 2. [Naming conventions](Naming-conventions)
- 3. [Application structure](Application-structure)
- 4. [Create A Release](Create-a-release)
+ - [Run We Love Coding](Run-We-Love-Coding)
+ - [Naming conventions](Naming-conventions)
+ - [Application structure](Application-structure)
+ - [Create A Release](Create-a-release)
+ - [Java Server Faces](Working-with-JSF)
 
 ## JEE
  - Reference
  - How-Tos
- - [Java Server Faces](Working-with-JSF)
 
 ## Best Practices 
  * [JavaScript](Best-Practices-JavaScript)
