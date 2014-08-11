@@ -1,6 +1,15 @@
 ## Administration
 - [Google Developers Console for Auth Credentials](https://console.developers.google.com/project/apps~we-love-coding/apiui/credential)
 
+## Digital distrubution 
+ - https://gumroad.com/
+
+## Links zum Boom / Trend von Tutorials
+
+> “I felt like age shouldn’t hold me back as long as I can code,” said Anderson, now 15 and a soon-to-be sophomore at Flintridge Preparatory School in La Cañada, California, who taught himself several programming languages and built apps based on online tutorials.
+
+http://www.bloomberg.com/news/2014-07-08/silicon-valley-s-talent-grab-spawns-high-school-interns.html
+
 ## Rechtliches
 - [Abmahncheck](http://www.abmahnung-internet.de/abmahncheck/)
 - [Gekaufte Blogposts](http://www.e-recht24.de/artikel/marketing-seo/7573-gekaufte-fans-bezahlte-blogposts.html)
