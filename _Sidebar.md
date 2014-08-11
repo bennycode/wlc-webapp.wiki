@@ -27,3 +27,4 @@
 
 ## Tools
  * [Developer Tools](Dev-Tools)
+ * [SEO Tools](SEO-Tools]
