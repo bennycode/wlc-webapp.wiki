@@ -26,5 +26,4 @@
  * [Quotes](Quotes)
 
 ## Tools
- * [CSS Unminifier](http://mrcoles.com/blog/css-unminify/)
- * [Code Search](http://code.ohloh.net/)
+ * [Developer Tools](Dev-Tools)
