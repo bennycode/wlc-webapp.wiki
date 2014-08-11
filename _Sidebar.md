@@ -13,4 +13,4 @@
  * [Refactoring](Refactoring)
 
 ## Legacy
- * [Merge FHB-Fork with WLC-Original](Merge-FHB-Fork-with-WLC)
+ * [Merge FHB-Fork with WLC](Merge-FHB-Fork-with-WLC)
