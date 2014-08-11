@@ -1,3 +1,5 @@
+![](https://docs.google.com/file/d/0B1Rrb7yxWPvLWlBrMTc5eFZnQ3c/edit)
+
 ## How to add additional properties
 
 - Add property to Entity (don't forget Setter & Getter!)
