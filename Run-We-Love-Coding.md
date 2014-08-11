@@ -20,3 +20,11 @@
 - Projekt deployen
 
 ## Einzelschritte
+
+### Datenbank erstellen
+
+### nbactions.xml kopieren
+
+### Node und LESS installieren
+
+### LESS Compiler in NetBeans einstellen
