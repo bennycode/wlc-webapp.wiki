@@ -50,9 +50,7 @@ Es folgen die benötigten Schritte zur Installation von LESS:
 
 1. [Install NodeJS](http://nodejs.org/)
 2. On command line: 
-```bash
-npm install -g less
-```
+**npm install -g less**
 3. Add **lessc.cmd** (for Windows) to the LESS path in NetBeans:
 **C:\Users\username\AppData\Roaming\npm\lessc.cmd**
 
