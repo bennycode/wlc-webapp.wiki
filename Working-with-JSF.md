@@ -1,5 +1,11 @@
 # JSF
 
+## Lessons learned
+
+- Avoid using component bindings to a bean that has session scope
+- Never assign FacesContext as instance variable of a view/session/application scoped managed bean, because the FacesContext instance is request scoped 
+- [h:commandButton is not working](http://stackoverflow.com/a/2120183/451634)
+
 ## Links
 - [How to do 10 Common Tasks in JSF 2.0](http://java.dzone.com/articles/how-do-10-common-tasks-jsf-20)
 
