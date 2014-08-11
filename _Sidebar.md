@@ -30,4 +30,5 @@
 
 ## Links
  * [Cool Projects](Cool-Projects)
+ * [Rules & Conventions](Links---Rules-&-Conventions)
  * [Links](Links)
