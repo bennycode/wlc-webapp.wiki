@@ -8,9 +8,13 @@
  3. [Application structure](Application-structure)
  4. [Create A Release](Create-a-release)
 
+## JEE
+ - Reference
+ - How-Tos
+ - [Java Server Faces](Working-with-JSF)
+
 ## Best Practices 
  * [JavaScript](Best-Practices-JavaScript)
- * [Java Server Faces](Working-with-JSF)
  * [Refactoring](Refactoring)
 
 ## Infrastructure
