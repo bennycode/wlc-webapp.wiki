@@ -59,3 +59,7 @@ Es folgen die benötigten Schritte zur Installation von LESS:
 Damit NetBeans den installierten LESS Compiler kennt, muss er in NetBeans angegeben werden:
 
 ![](https://dl.dropboxusercontent.com/u/74217418/we-love-coding/webapp-setup/2-less-netbeans.png)
+
+Im Projekt sollte man nochmal überprüfen, ob dort auch die richtigen Pfade hinterlegt sind. Hat man die ```nbactions.xml``` richtig kopiert, sollte das bereits der Fall sein.
+
+![](https://dl.dropboxusercontent.com/u/74217418/we-love-coding/webapp-setup/3-less-project.png)
