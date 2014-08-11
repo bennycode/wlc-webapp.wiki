@@ -4,10 +4,10 @@
  * [![Build Status](http://93.180.157.228:8080/buildStatus/icon?job=WeLoveCoding_Test)](http://93.180.157.228:8080/job/WeLoveCoding_Test/)
 
 ## Onboarding
- * [Run We Love Coding](Run-We-Love-Coding)
- * [Application structure](Application-structure)
- * [Naming conventions](Naming-conventions)
- * [Create A Release](Create-a-release)
+ 1. [Run We Love Coding](Run-We-Love-Coding)
+ 2. [Naming conventions](Naming-conventions)
+ 3. [Application structure](Application-structure)
+ 4. [Create A Release](Create-a-release)
 
 ## Best Practices 
  * [JavaScript](Best-Practices-JavaScript)
