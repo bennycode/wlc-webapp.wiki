@@ -63,3 +63,8 @@ Damit NetBeans den installierten LESS Compiler kennt, muss er in NetBeans angege
 Im Projekt sollte man nochmal überprüfen, ob dort auch die richtigen Pfade hinterlegt sind. Hat man die ```nbactions.xml``` richtig kopiert, sollte das bereits der Fall sein.
 
 ![](https://dl.dropboxusercontent.com/u/74217418/we-love-coding/webapp-setup/3-less-project.png)
+
+
+### Projekt durchbauen und starten
+
+Nach Installation aller benötigten Komponenten, kann man ein ```Clean & Build``` für die Webapp ausführen. Dabei werden Tests mit einer in-memory-Datenbank ausgeführt. Startet man die Webapp, sollte man darauf achten, dass der MySQL-Server auch gestartet ist, da es sonst zu Verbindungsproblemen mit der Datenbank kommen kann, die den erfolgreichen Start der App verhindern.
