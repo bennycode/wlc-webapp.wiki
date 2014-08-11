@@ -13,6 +13,8 @@
  * [Java Server Faces](Working-with-JSF)
  * [Refactoring](Refactoring)
 
+## Infrastructure
+
 ## Legacy
  * [Merge FHB-Fork with WLC](Merge-FHB-Fork-with-WLC)
 
