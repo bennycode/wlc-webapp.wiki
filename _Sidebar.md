@@ -9,9 +9,9 @@
  - [Create A Release](Create-a-release)
  - [Java Server Faces](Working-with-JSF)
 
-## JEE
+## Java & JEE
  - Reference
- - How-Tos
+ - [How-Tos](How-tos---Java)
 
 ## Best Practices 
  * [JavaScript](Best-Practices-JavaScript)
