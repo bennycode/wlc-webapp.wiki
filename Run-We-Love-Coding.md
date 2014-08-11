@@ -36,6 +36,10 @@ Benutzer von XAMPP können die oben angegebene Konfiguration ganz einfach über 
 
 ### nbactions.xml kopieren
 
+Wir haben ein Google-Drive Laufwerk, auf dem Dateien und Informationen zu unserem Projekt speichern. Das Laufwerk auf dem Dateien gespeichert werden, die nur für interne Verwendungszwecke gedacht sind, heißt "We Love Coding (secrets)". Dateien, die auch für die Öffentlichkeit bestimmt sind, werden in "We Love Coding" (ohne "secrets") abgelegt.
+
+Die Datei ```nbactions.xml``` enthält Informationen zu Access Token und Auth Credentials unserer Webseite. Aus diesem Grund ist die Datei nicht für die Öffentlichkeit bestimmt und nur mit bestimmten Zugriffsrechten  abrufbar.
+
 ### Node und LESS installieren
 
 ### LESS Compiler in NetBeans einstellen
