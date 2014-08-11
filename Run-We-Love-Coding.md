@@ -58,7 +58,7 @@ Es folgen die benötigten Schritte zur Installation von LESS:
 
 Damit NetBeans den installierten LESS Compiler kennt, muss er in NetBeans angegeben werden:
 
-Achtung: "Generate extra information" bitte ausschalten (bei SASS und auch bei LESS)! (Siehe [Disable debug info](https://netbeans.org/bugzilla/show_bug.cgi?id=237855#c1))
+Achtung: "Generate extra information" bitte ausschalten (bei Sass und auch bei LESS)! (Siehe [Disable debug info](https://netbeans.org/bugzilla/show_bug.cgi?id=237855#c1))
 
 ![](https://dl.dropboxusercontent.com/u/74217418/we-love-coding/webapp-setup/2-less-netbeans.png)
 
