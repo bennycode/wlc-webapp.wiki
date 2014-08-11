@@ -23,6 +23,14 @@
 
 ### Datenbank erstellen
 
+Für die Entwicklung an der We Love Coding Webapp wird eine MySQL 5-Datenbank benötigt. Für die Datenbank muss ein eigener Benutzer mit allen Rechten für diese Datenbank angelegt werden. Folgende Account-Details sind dabei zu berücksichtigen:
+
+- Database: welovecoding
+- User: welovecoding
+- Password: 123456
+- Host: localhost
+
+
 ### nbactions.xml kopieren
 
 ### Node und LESS installieren
