@@ -5,8 +5,9 @@
 
 ## Onboarding
  * [Run We Love Coding](Run-We-Love-Coding)
- * [Create A Release](Create-a-release)
  * [Application structure](Application-structure)
+ * [Naming conventions](Naming-conventions)
+ * [Create A Release](Create-a-release)
 
 ## Best Practices 
  * [JavaScript](Best-Practices-JavaScript)
