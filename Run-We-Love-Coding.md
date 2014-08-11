@@ -55,3 +55,7 @@ Es folgen die benötigten Schritte zur Installation von LESS:
 **C:\Users\username\AppData\Roaming\npm\lessc.cmd**
 
 ### LESS Compiler in NetBeans einstellen
+
+Damit NetBeans den installierten LESS Compiler kennt, muss er in NetBeans angegeben werden:
+
+![](https://dl.dropboxusercontent.com/u/74217418/we-love-coding/webapp-setup/2-less-netbeans.png)
