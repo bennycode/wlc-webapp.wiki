@@ -18,3 +18,4 @@
 
 ## Website content
  * [Glossary](Glossary)
+ * [Quotes](Quotes)
