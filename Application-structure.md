@@ -1,4 +1,4 @@
-![](https://docs.google.com/file/d/0B1Rrb7yxWPvLWlBrMTc5eFZnQ3c/edit)
+![](https://dl.dropboxusercontent.com/u/74217418/we-love-coding/webapp-structure/overview.png)
 
 ## How to add additional properties
 
