@@ -1,3 +1,6 @@
+## Similiar sites
+- [bitfountain](http://bitfountain.io/]
+
 ## Administration
 - [Google Developers Console for Auth Credentials](https://console.developers.google.com/project/apps~we-love-coding/apiui/credential)
 
