@@ -4,7 +4,8 @@
 ## Administration
 - [Google Developers Console for Auth Credentials](https://console.developers.google.com/project/apps~we-love-coding/apiui/credential)
 
-## Digital distrubution 
+## Digital distrubution
+ - https://leanpub.com/
  - https://gumroad.com/
 
 ## Links zum Boom / Trend von Tutorials
