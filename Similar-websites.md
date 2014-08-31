@@ -7,6 +7,7 @@
 * [code school](https://www.codeschool.com/)
 * [codebabes.com](https://codebabes.com/)
 * [digitaleducation.tv](http://www.digitaleducation.tv/)
+* [edudip](http://www.edudip.com/)
 * [egghead.io](https://egghead.io/)
 * [Get help from an expert over live video](https://helpouts.google.com/)
 * [gotoandlearn](http://gotoandlearn.com/)
