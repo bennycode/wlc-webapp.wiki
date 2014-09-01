@@ -27,6 +27,9 @@
 ## Facts
 * Best selling course on Udemy: https://www.udemy.com/user-experience-design-fundamentals/ (2014/06/22)
 
+## Press: Other Programming Tutorials
+ * [Programming Apps Teach the Basics of Code](http://www.nytimes.com/2014/08/28/technology/personaltech/get-cracking-on-learning-computer-code.html)
+
 ## Reviews
 * http://blog.ted.com/2013/01/29/10-places-where-anyone-can-learn-to-code/ 
 
