@@ -14,6 +14,8 @@
 
 http://www.bloomberg.com/news/2014-07-08/silicon-valley-s-talent-grab-spawns-high-school-interns.html
 
+[Warum man Coden lernen sollte](http://www.sueddeutsche.de/digital/programmieren-warum-man-coden-lernen-sollte-1.2063091)
+
 ## Rechtliches
 - [Abmahncheck](http://www.abmahnung-internet.de/abmahncheck/)
 - [Gekaufte Blogposts](http://www.e-recht24.de/artikel/marketing-seo/7573-gekaufte-fans-bezahlte-blogposts.html)
