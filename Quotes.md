@@ -4,4 +4,10 @@
 
 > Test early; Refactor often; Make things. — [Eric Wendelin](http://www.eriwen.com/)
 
+> Make it work, then make it better. — Startup Vitamins
 
+> Done is better than perfect. — Startup Vitamins
+
+> Deploy now. Regret later. — Panayiotis Lipidris
+
+ 
