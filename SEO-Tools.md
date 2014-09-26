@@ -5,3 +5,4 @@
 - [http://tools.quicksprout.com/analyze/www.welovecoding.com](http://tools.quicksprout.com/analyze/www.welovecoding.com)
 - [SEO Tools from OnPage.org](http://de.onpage.org/about/free-tools/)
 - [Load testing from the cloud (free credits)](https://www.blitz.io/bKjFTlt40QR0nr7aXHFJ0Y)
+- [Pingdom Website Speed Test](http://tools.pingdom.com/fpt/)
