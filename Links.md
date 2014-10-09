@@ -7,6 +7,7 @@
 ## Digital distrubution
  - https://leanpub.com/
  - https://gumroad.com/
+ - https://www.braintreepayments.com/get-started
 
 ## Links zum Boom / Trend von Tutorials
 
