@@ -1,2 +1,12 @@
-# In the sidebar you must look.
-![](http://img1.wikia.nocookie.net/__cb20130417191642/disney/images/thumb/7/70/Star_wars_yoda.jpg/640px-Star_wars_yoda.jpg)
+## Project setup
+
+### Less compiler
+```bash
+npm install -g less
+```
+
+Less location:
+`%USERPROFILE%\AppData\Roaming\npm\node_modules\less`
+
+Less compiler:
+`%USERPROFILE%\AppData\Roaming\npm\lessc.cmd`
