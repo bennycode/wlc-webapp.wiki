@@ -1,6 +1,9 @@
 ## Project setup
 
 ### Less compiler
+
+Installation:
+
 ```bash
 npm install -g less
 ```
