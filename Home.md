@@ -5,8 +5,10 @@
 npm install -g less
 ```
 
-Less location:
+Directory:
+
 `%USERPROFILE%\AppData\Roaming\npm\node_modules\less`
 
-Less compiler:
+Compiler:
+
 `%USERPROFILE%\AppData\Roaming\npm\lessc.cmd`
