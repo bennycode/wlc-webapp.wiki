@@ -1,4 +1,4 @@
-> Always strive to make code that can be modified with the least number of edits. — [Lea Verou](http://lea.verou.me/)
+> Always strive to make code that can be modified with the least number of edits. — [Lea Verou](http://lea.verou.me/) ([source](https://24ways.org/2011/css3-patterns-explained))
 
 > Optimize only as needed. — [Adam Bien](http://adam-bien.com/)
 
