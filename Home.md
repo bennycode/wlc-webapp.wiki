@@ -15,3 +15,21 @@ Directory:
 Compiler:
 
 `%USERPROFILE%\AppData\Roaming\npm\lessc.cmd`
+
+## Server Restart
+
+Usually the server crashes after ~146 days. After that you need to take the following actions:
+
+```bash
+kill -n 9 <pid of glassfish main process>
+service glassfish start
+```
+
+**kill alternative:**
+
+```bash
+htop
+<select glassfish main process>
+<F9>
+<9>
+```
