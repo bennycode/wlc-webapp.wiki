@@ -18,7 +18,7 @@ Compiler:
 
 ## Server Restart
 
-Usually the server crashes after ~146 days. After that you need to take the following actions:
+Usually the server crashes between 146 and 275 days. After that you need to take the following actions:
 
 ```bash
 kill -n 9 <pid of glassfish main process>
